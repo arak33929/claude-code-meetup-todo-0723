@@ -42,6 +42,14 @@ h1 {
   font-size: 14px;
 }
 
+.add-form select {
+  padding: 8px 10px;
+  border: 1px solid #ccd1da;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+}
+
 .add-form button {
   padding: 8px 16px;
   border: none;
@@ -117,6 +125,35 @@ ul.todo-list {
   border: 1px solid #dc2626;
   border-radius: 4px;
   padding: 1px 6px;
+}
+
+.badge-priority {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #4b5563;
+  border: 1px solid #ccd1da;
+  border-radius: 999px;
+  padding: 1px 8px 1px 6px;
+}
+
+.priority-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.priority-high .priority-dot {
+  background: #dc2626;
+}
+
+.priority-medium .priority-dot {
+  background: #d97706;
+}
+
+.priority-low .priority-dot {
+  background: #16a34a;
 }
 
 .todo-item .delete {
